@@ -1,0 +1,12 @@
+body {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+  font-family: sans-serif;
+}
+
+pre {
+  background: #f0f3f6;
+  padding: 16px;
+  border-radius: 8px;
+}
